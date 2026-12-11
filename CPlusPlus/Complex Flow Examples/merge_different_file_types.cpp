@@ -16,6 +16,8 @@
  * - Prints JSON responses for the two conversions and the final merge; non-2xx exits with concise error.
  */
 
+#include "../cloud_api.h"
+
 #include <cpr/cpr.h>
 #include <nlohmann/json.hpp>
 
@@ -27,13 +29,6 @@
 
 namespace fs = std::filesystem;
 using json = nlohmann::json;
-
-static std::string rtrim_slashes(std::string s) {
-    while (!s.empty() && (s.back() == '/' || s.back() == '\\')) {
-        s.pop_back();
-    }
-    return s;
-}
 
 static void load_dotenv_if_present(const fs::path &p) {
     std::ifstream f(p);
@@ -76,7 +71,7 @@ static std::string convert_to_pdf_id(const std::string &base,
                                      const fs::path &input) {
     cpr::Header hdr{{"Api-Key", api_key}, {"Accept", "application/json"}};
     cpr::Multipart mp{{"file", cpr::File{input.string()}}};
-    auto res = cpr::Post(cpr::Url{base + "/pdf"}, hdr, mp);
+    auto res = cpr::Post(cpr::Url{base + "/pdf"}, hdr, mp, cpr::Redirect{0L, false});
     if (res.error || res.status_code < 200 || res.status_code >= 300) {
         throw std::runtime_error(
             "Convert failed: " + std::to_string(res.status_code) + "\n" +
@@ -103,19 +98,21 @@ int main(int argc, char **argv) {
         std::cerr << "Missing PDFREST_API_KEY\n";
         return 1;
     }
-    std::string base = getenv("PDFREST_URL") ? getenv("PDFREST_URL") : "https://api.pdfrest.com";
-    base = rtrim_slashes(base);
+    const auto base = pdfrest::cloud_api_origin();
+    if (!base) {
+        return 1;
+    }
 
     try {
-        std::string img_id = convert_to_pdf_id(base, key, img);
-        std::string ppt_id = convert_to_pdf_id(base, key, ppt);
+        std::string img_id = convert_to_pdf_id(*base, key, img);
+        std::string ppt_id = convert_to_pdf_id(*base, key, ppt);
 
         cpr::Header hdr{{"Api-Key", key}, {"Accept", "application/json"}};
         cpr::Multipart mp{
             {"id[]", img_id}, {"type[]", "id"}, {"pages[]", "all"},
             {"id[]", ppt_id}, {"type[]", "id"}, {"pages[]", "all"}
         };
-        auto merge = cpr::Post(cpr::Url{base + "/merged-pdf"}, hdr, mp);
+        auto merge = cpr::Post(cpr::Url{*base + "/merged-pdf"}, hdr, mp, cpr::Redirect{0L, false});
         if (merge.error || merge.status_code < 200 || merge.status_code >= 300) {
             std::cerr << "Merge failed (" << merge.status_code << ")\n"
                       << merge.error.message << "\n" << merge.text << "\n";

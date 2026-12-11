@@ -17,6 +17,8 @@
  *   error to stderr and exit non-zero.
  */
 
+#include "../../cloud_api.h"
+
 #include <cpr/cpr.h>
 #include <nlohmann/json.hpp>
 
@@ -29,13 +31,6 @@
 
 namespace fs = std::filesystem;
 using json = nlohmann::json;
-
-static std::string rtrim_slashes(std::string s) {
-    while (!s.empty() && (s.back() == '/' || s.back() == '\\')) {
-        s.pop_back();
-    }
-    return s;
-}
 
 static void load_dotenv_if_present(const fs::path &path) {
     std::ifstream f(path);
@@ -98,9 +93,10 @@ int main(int argc, char *argv[]) {
     }
     std::string api_key = api_key_c;
 
-    const char *base_url_c = std::getenv("PDFREST_URL");
-    std::string base_url = base_url_c && std::string(base_url_c).size() ? base_url_c : std::string("https://api.pdfrest.com");
-    base_url = rtrim_slashes(base_url);
+    const auto base = pdfrest::cloud_api_origin();
+    if (!base) {
+        return 1;
+    }
 
     auto maybe_data = read_file_to_string(input_path);
     if (!maybe_data) {
@@ -110,7 +106,7 @@ int main(int argc, char *argv[]) {
     std::string body = std::move(*maybe_data);
 
     cpr::Header headers{{"Api-Key", api_key}, {"Accept", "application/json"}, {"Content-Type", "application/octet-stream"}, {"Content-Filename", input_path.filename().string()}};
-    auto res = cpr::Post(cpr::Url{base_url + "/upload"}, headers, cpr::Body{body});
+    auto res = cpr::Post(cpr::Url{*base + "/upload"}, headers, cpr::Body{body}, cpr::Redirect{0L, false});
     if (res.error || res.status_code < 200 || res.status_code >= 300) {
         std::cerr << "Upload failed (status " << res.status_code << "): " << res.error.message << "\n" << res.text << "\n";
         return 1;
@@ -129,7 +125,8 @@ int main(int argc, char *argv[]) {
     json payload = { {"id", uploaded_id}, {"target_word_count", 100} };
 
     cpr::Header sum_headers{{"Api-Key", api_key}, {"Accept", "application/json"}, {"Content-Type", "application/json"}};
-    auto sum_res = cpr::Post(cpr::Url{base_url + "/summarized-pdf-text"}, sum_headers, cpr::Body{payload.dump()});
+    auto sum_res = cpr::Post(cpr::Url{*base + "/summarized-pdf-text"}, sum_headers,
+                             cpr::Body{payload.dump()}, cpr::Redirect{0L, false});
     if (sum_res.error || sum_res.status_code < 200 || sum_res.status_code >= 300) {
         std::cerr << "Summarize failed (status " << sum_res.status_code << "): " << sum_res.error.message << "\n" << sum_res.text << "\n";
         return 1;
