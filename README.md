@@ -71,3 +71,14 @@ After you have successfully sent an API Call using these examples, take a look a
 
 ## Support
 Need help? Contact us through our [Support form](https://pdfrest.com/support) and our team will assist you.
+
+## Tutorials by Language
+
+Browse tutorials by the language or tool you use.
+
+- [cURL](cURL/README.md#tutorials)
+- [.NET (C#)](DotNET/README.md#tutorials)
+- [Java](Java/README.md#tutorials)
+- [JavaScript (Node.js)](JavaScript/README.md#tutorials)
+- [PHP](PHP/README.md#tutorials)
+- [Python](Python/README.md#tutorials)
