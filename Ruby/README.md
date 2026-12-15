@@ -139,7 +139,7 @@ Notes:
         - `PDFREST_URL=https://eu-api.pdfrest.com/`
     - If `PDFREST_URL` is not set, the default US endpoint is used.
 - More information
-    - Learn how EU GDPR API calls work: https://pdfrest.com/pricing#how-do-eu-gdpr-api-calls-work
+    - [Learn how EU GDPR API calls work](https://pdfrest.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=api_samples#how-do-eu-gdpr-api-calls-work)
 
 ---
 

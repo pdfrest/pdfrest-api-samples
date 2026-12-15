@@ -27,7 +27,7 @@ For the **HTTP Request**, set up a **POST** to `https://api.pdfrest.com/upload`.
 
 ![pdfrest-n8n-solution-3.png](https://cms.pdfrest.com/content/images/2025/09/pdfrest-n8n-solution-3.png)
 
-Create one **Header Parameter** for `api-key` and set your API Key in the value. Your API Key can be found, when logged in, at the very bottom of the [Account page](https://pdfrest.com/account).
+Create one **Header Parameter** for `api-key` and set your API Key in the value. Your API Key can be found, when logged in, at the very bottom of the [Account page](https://pdfrest.com/account/?utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 
 ![pdfrest-n8n-solution-4.png](https://cms.pdfrest.com/content/images/2025/09/pdfrest-n8n-solution-4.png)
 
@@ -113,6 +113,6 @@ Just as when we called `/pdf` above, this **HTTP Request** will result in a JSON
 ![pdfrest-n8n-solution-16.png](https://cms.pdfrest.com/content/images/2025/09/pdfrest-n8n-solution-16.png)
 
 
-If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/) how we can help!
+If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) how we can help!
 
 ---

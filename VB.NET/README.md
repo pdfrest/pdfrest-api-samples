@@ -14,7 +14,7 @@ These VB.NET samples demonstrate how to call pdfRest APIs using HttpClient. A si
 
 2) Optional: EU/GDPR endpoint for European data residency and performance:
 - In `.env`, set `PDFREST_URL=https://eu-api.pdfrest.com`
-- More info: https://pdfrest.com/pricing#how-do-eu-gdpr-api-calls-work
+- More info: [EU GDPR API calls](https://pdfrest.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=api_samples#how-do-eu-gdpr-api-calls-work)
 
 3) Restore and build the project (from this folder):
 - `dotnet restore`

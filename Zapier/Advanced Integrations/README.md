@@ -6,13 +6,13 @@
 
 While pdfRest is not currently listed within the Zapier marketplace, pdfRest is callable as a REST API service, allowing for easy integration with Zapier workflows and other low/no-code services.
 
-Take a minute to [sign up for a free Starter account](https://pdfrest.com/getstarted) with pdfRest to generate a dedicated API Key, which will be required for sending calls to the service.
+Take a minute to [sign up for a free Starter account](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples) with pdfRest to generate a dedicated API Key, which will be required for sending calls to the service.
 
 ### Tutorial
 
-When working with pdfRest in Zapier, there will always be one or more initial steps that precede the document processing steps.  In other words, something has to happen first that triggers pdfRest to kick into action. These preceding hooks/steps/flows can be customized to meet your specific workflow needs. All that really matters is that at some point, you end up with one or more files that are ready to be processed using any of the [API Tools](https://pdfrest.com/apitools/) within the pdfRest toolkit. 
+When working with pdfRest in Zapier, there will always be one or more initial steps that precede the document processing steps.  In other words, something has to happen first that triggers pdfRest to kick into action. These preceding hooks/steps/flows can be customized to meet your specific workflow needs. All that really matters is that at some point, you end up with one or more files that are ready to be processed using any of the [API Tools](https://pdfrest.com/apitools/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) within the pdfRest toolkit.
 
-The following tutorial will demonstrate a flow that is triggered when a file is uploaded to a folder in Google Drive. This image file will automatically be processed with the pdfRest [Convert to PDF](https://pdfrest.com/apitools/convert-to-pdf/) tool, and the resulting PDF will be downloaded back into a separate folder in Google Drive.
+The following tutorial will demonstrate a flow that is triggered when a file is uploaded to a folder in Google Drive. This image file will automatically be processed with the pdfRest [Convert to PDF](https://pdfrest.com/apitools/convert-to-pdf/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) tool, and the resulting PDF will be downloaded back into a separate folder in Google Drive.
 
 We'll start with creating folders in Google Drive. 
 
@@ -53,7 +53,7 @@ For the Test step, hit "Test trigger" to detect the new files uploaded. A newly 
 
 ![Google Drive Test Input File.png](https://cms.pdfrest.com/content/images/2025/09/Google-Drive-Test-Input-File.png)
 
-Now you're ready to send your first call to pdfRest, which will use the [Upload Files](https://pdfrest.com/apitools/upload-files/) tool to prepare files for subsequent processing steps.
+Now you're ready to send your first call to pdfRest, which will use the [Upload Files](https://pdfrest.com/apitools/upload-files/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) tool to prepare files for subsequent processing steps.
 
 In the next step, select "Webhooks" as the action. This can be found under Utilities, or search 'webhooks' in the search bar.
 
@@ -123,4 +123,4 @@ Of course, you can customize the end step to pass pdfRest output files anywhere 
 <br/>
 
 ### Support
-If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/) how we can help!
+If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) how we can help!

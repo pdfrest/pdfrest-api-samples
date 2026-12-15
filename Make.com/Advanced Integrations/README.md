@@ -5,7 +5,7 @@
 
 [Make.com](https://www.make.com/) (formerly Integromat) is a convenient web application for streamlining the creation of automated workflows. Its web interface supports low/no-code incorporation of a wide variety of services. While pdfRest is not currently listed within their available services, pdfRest is callable via the built-in HTTP module, allowing for easy integration within Make scenarios.
 
-To get started, take a minute and [sign up for a free Starter account](https://pdfrest.com/getstarted/) with pdfRest to generate a dedicated API Key, which will be required for sending calls to the service.
+To get started, take a minute and [sign up for a free Starter account](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples) with pdfRest to generate a dedicated API Key, which will be required for sending calls to the service.
 
 ---
 
@@ -75,7 +75,7 @@ Click **Save** to confirm settings and return to the **Scenario** overview.
 ---
 ## Step 2: Upload from Google Drive to pdfRest
 
-The next step is to upload the input file using the [**/upload** API endpoint in pdfRest](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/#/upload).
+The next step is to upload the input file using the [**/upload** API endpoint in pdfRest](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/tool/upload-files/?utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 
 Click **+** to add a new **App**, then find the built-in **HTTP** **App**. (You may have to search for "http" first.)
 
@@ -114,11 +114,11 @@ With both **Apps** added, add a new file to your watched folder and then click *
 ---
 ## Step 3: Compress PDF Files on Google Drive with pdfRest
 
-The next step is to process the newly uploaded PDFs using the pdfRest API. This will use the [**/compressed-pdf** API endpoint](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/#/compressed-pdf).
+The next step is to process the newly uploaded PDFs using the pdfRest API. This will use the [**/compressed-pdf** API endpoint](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/tool/compress-pdf/?utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 
 Click **+** to add another **HTTP App** with the **Make an API Key Auth request** action.
 
-Set the **URL**to the endpoint of the pdfRest tool you wish to use, in this **Scenario** we are using `https://api.pdfrest.com/compressed-pdf` to optimize the size of the document. This example will use the [Compress PDF API Tool to optimize the file size of the document](https://pdfrest.com/apitools/compress-pdf/).
+Set the **URL**to the endpoint of the pdfRest tool you wish to use, in this **Scenario** we are using `https://api.pdfrest.com/compressed-pdf` to optimize the size of the document. This example will use the [Compress PDF API Tool to optimize the file size of the document](https://pdfrest.com/apitools/compress-pdf/?utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 
 Ensure that **Credentials** is set to the keychain you created earlier. Set **Method** to `POST`, and set **Body type** to `Multipart/form-data`.
 
@@ -178,7 +178,7 @@ Your processed file should now be available in your destination folder.
 Of course, you can customize the end step to pass pdfRest output files anywhere you need to send them for the next steps in their journey.
 
 
-If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/) how we can help!
+If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) how we can help!
 
 ---
 
@@ -186,4 +186,4 @@ If you have any trouble getting this set up or would like more information about
 
 By following this guide, you've successfully created a powerful, automated workflow that integrates Make, Google Drive, pdfRest, and your documents. The pdfRest API Toolkit includes dozens of other endpoints for document signing, conversion, securing, and more - all of which can be integrated with Make and your document workflows.
 
-Now that you've mastered the basics, what will you build next? Get started by [signing up for a free pdfRest Starter account](https://pdfrest.com/getstarted/) and explore the full range of what's possible with the pdfRest API.
+Now that you've mastered the basics, what will you build next? Get started by [signing up for a free pdfRest Starter account](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples) and explore the full range of what's possible with the pdfRest API.

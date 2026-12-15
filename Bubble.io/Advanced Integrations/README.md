@@ -4,7 +4,7 @@
 
 [Bubble.io](https://bubble.io/) is a powerful no-code/low-code platform that lets you build and launch fully functional web applications visually, without writing any traditional code. Using its built-in **API Connector** plugin, you can connect your app to external APIs like pdfRest to create powerful, automated document workflows.
 
-To get started, [sign up for a free Starter account](https://pdfrest.com/getstarted/) with pdfRest to generate your dedicated API Key. You’ll use this key to authenticate requests from Bubble.io.
+To get started, [sign up for a free Starter account](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples) with pdfRest to generate your dedicated API Key. You’ll use this key to authenticate requests from Bubble.io.
 
 ---
 
@@ -45,14 +45,14 @@ In the API setup:
 
 Each endpoint requires specific parameters in its API call. Click the name of the APIs below for direct links to their documentation.
 
-- [**Upload API**](https://pdfrest.com/apitools/upload-files/)
+- [**Upload API**](https://pdfrest.com/apitools/upload-files/?utm_source=github&utm_medium=referral&utm_campaign=api_samples)
   - Parameters
     - `file`: The file to be uploaded to the pdfRest server
     - `url`: The URL of a file publicly available on the internet to upload to the pdfRest server
 
 ![Upload API configuration.png](https://cms.pdfrest.com/content/images/2025/09/Upload-API-configuration.png)
 
-- [**Convert to PDF/A API**](https://pdfrest.com/apitools/convert-to-pdfa/)
+- [**Convert to PDF/A API**](https://pdfrest.com/apitools/convert-to-pdfa/?utm_source=github&utm_medium=referral&utm_campaign=api_samples)
   - Parameters:
     - One of:
       - `file`: The file to be sent in the request's form data (dynamic)
@@ -63,7 +63,7 @@ Each endpoint requires specific parameters in its API call. Click the name of th
 
 ![PDF:A API configuration.png](https://cms.pdfrest.com/content/images/2025/09/PDF-A-API-configuration.png)
 
-- [**Merge PDFs API**](https://pdfrest.com/apitools/merge-pdfs/)
+- [**Merge PDFs API**](https://pdfrest.com/apitools/merge-pdfs/?utm_source=github&utm_medium=referral&utm_campaign=api_samples)
   - Parameters
     - `id`: The list of file id's uploaded to the pdfRest server
       - For `id`'s value, use `<idX>` where `X` is the number of the file, as shown in the image below. You may use as many `<idX>`'s as you like, but remember to include the same amount of values for the `type` and `pages` lists!
@@ -73,7 +73,7 @@ Each endpoint requires specific parameters in its API call. Click the name of th
 
 ![Merge API configuration.png](https://cms.pdfrest.com/content/images/2025/09/Merge-API-configuration.png)
 
-If you'd like to use a tool that isn't explicitly shown here, most tools can be easily added simply by defining the parameters as shown in the [pdfRest API Toolkit Reference Guide](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/).
+If you'd like to use a tool that isn't explicitly shown here, most tools can be easily added simply by defining the parameters as shown in the [pdfRest API Toolkit Reference Guide](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/?utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 
 ---
 ## Step 3: Create Visual Elements in Bubble
@@ -89,7 +89,7 @@ A simple visual implementation of Convert to PDF/A might look like the following
 
 ![Convert to PDF:A.png](https://cms.pdfrest.com/content/images/2025/09/Convert-to-PDF-A-1.png)
 
-For defining the options in the drop down, make sure to match the values *exactly* as defined in the [Convert to PDF/A documentation](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/#/pdfa).
+For defining the options in the drop down, make sure to match the values *exactly* as defined in the [Convert to PDF/A documentation](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/tool/convert-pdf-to-pdfa/?utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 
 ![PDF:A Dropdown configuration.png](https://cms.pdfrest.com/content/images/2025/09/PDF-A-Dropdown-configuration.png)
 
@@ -169,4 +169,4 @@ When configured correctly, the **Download** button should then take you to the U
 
 By installing the API Connector, creating visual elements, and configuring workflows, you’ve now linked Bubble.io to the pdfRest API Toolkit's Upload, PDF/A, and Merge PDFs endpoints. The pdfRest API Toolkit includes many tools for Compression, Security, Digital Signatures, and so much more that can be connected in similar fashion.
 
-Once you’ve mastered this foundation, you can extend your Bubble.io app into a complete document automation platform! [Sign up for a free pdfRest Starter account](https://pdfrest.com/getstarted/) and start exploring the possibilities.
+Once you’ve mastered this foundation, you can extend your Bubble.io app into a complete document automation platform! [Sign up for a free pdfRest Starter account](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples) and start exploring the possibilities.

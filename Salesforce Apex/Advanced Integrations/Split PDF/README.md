@@ -207,4 +207,4 @@ This code adds a `parentId` parameter to the `splitPDF` method to indicate where
 ## The Takeaway
 The concepts in this tutorial should apply more broadly for sending files with Apex via http request to other services as well, but we cannot guarantee that all other services will accept the format of requests demonstrated here. Of course, we can guarantee that our code samples will work with pdfRest API Toolkit!
 
-Ready to test this integration? If you're set up to develop within your Salesforce account, all you'll need is the code above and a pdfRest API Key - [generate one now for free](https://pdfrest.com/getstarted)!
+Ready to test this integration? If you're set up to develop within your Salesforce account, all you'll need is the code above and a pdfRest API Key - [generate one now for free](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples)!

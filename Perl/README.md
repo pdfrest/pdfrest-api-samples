@@ -7,7 +7,7 @@ A set of Perl scripts that demonstrate how to call the pdfRest API. Samples are 
 
 ## Prerequisites
 - Perl 5.26+ on macOS/Linux/WSL.
-- A pdfRest API key (get one at https://pdfrest.com/getstarted/).
+- [Get a free pdfRest API key](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples).
 - cpanm (cpanminus) to install dependencies.
 
 ### Install cpanm
@@ -32,7 +32,7 @@ A set of Perl scripts that demonstrate how to call the pdfRest API. Samples are 
 - For GDPR compliance and improved performance in Europe, set in `.env`:
   - `PDFREST_URL=https://eu-api.pdfrest.com/`
 - If `PDFREST_URL` is not set, the default US endpoint is used.
-- More information: https://pdfrest.com/pricing#how-do-eu-gdpr-api-calls-work
+- More information: [EU GDPR API calls](https://pdfrest.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=api_samples#how-do-eu-gdpr-api-calls-work)
 
 ## Run the Samples
 - JSON Markdown: `perl "Endpoint Examples/JSON Payload/markdown.pl" input.pdf`
