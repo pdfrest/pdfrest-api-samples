@@ -1,1 +1,1 @@
-This directory contains examples and instructions for integrating [pdfRest](https://pdfrest.com) with the low-code platform [Make.com](https://www.make.com/) to support PDF processing workflows within Make scenarios.
+This directory contains examples and instructions for integrating [pdfRest](https://pdfrest.com/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) with the low-code platform [Make.com](https://www.make.com/) to support PDF processing workflows within Make scenarios.

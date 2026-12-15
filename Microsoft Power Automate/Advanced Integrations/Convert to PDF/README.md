@@ -8,12 +8,12 @@
 ## Overview
 [Microsoft Power Automate](https://powerautomate.microsoft.com/en-us/) is a convenient tool for streamlining the creation of automated workflows. Its web interface supports the connection of hundreds of services with minimal coding requirements. While pdfRest is not currently listed within the Power Automate marketplace, pdfRest is callable as a REST API service, allowing for easy integration with Power Automate workflows and other low/no-code services.
 
-Take a minute to [sign up for a free Starter account](https://pdfrest.com/getstarted) with pdfRest to generate a dedicated API Key, which will be required for sending calls to the service.
+Take a minute to [sign up for a free Starter account](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples) with pdfRest to generate a dedicated API Key, which will be required for sending calls to the service.
 
 Watch the [video](https://youtu.be/HTaDbvh_KVE) for a quick guided tour then follow along with complete step-by-step instructions below.
 
 ## Tutorial
-When working with pdfRest in Power Automate, there will always be one or more initial steps that precede the document processing steps. In other words, something has to happen first that triggers pdfRest to kick into action. These preceding hooks/steps/flows can be customized to meet your specific workflow needs. All that really matters is that at some point, you end up with one or more files that are ready to be processed using any of the [API Tools](https://pdfrest.com/apitools/) within the pdfRest toolkit. The following tutorial will demonstrate a flow that is triggered when an image file is uploaded to a OneDrive folder. This image file will automatically be processed with the pdfRest [Convert to PDF](https://pdfrest.com/apitools/convert-to-pdf/) tool, and the resulting PDF will be downloaded back into another folder in OneDrive.
+When working with pdfRest in Power Automate, there will always be one or more initial steps that precede the document processing steps. In other words, something has to happen first that triggers pdfRest to kick into action. These preceding hooks/steps/flows can be customized to meet your specific workflow needs. All that really matters is that at some point, you end up with one or more files that are ready to be processed using any of the [API Tools](https://pdfrest.com/apitools/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) within the pdfRest toolkit. The following tutorial will demonstrate a flow that is triggered when an image file is uploaded to a OneDrive folder. This image file will automatically be processed with the pdfRest [Convert to PDF](https://pdfrest.com/apitools/convert-to-pdf/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) tool, and the resulting PDF will be downloaded back into another folder in OneDrive.
 
 Once you've set up your initial steps that produce one or more files, the first action required for integration with pdfRest is `HTTP`, which is a Power Automate premium offering and will require a license:
 
@@ -23,7 +23,7 @@ With a premium license setup, type ‘http’ in the search box, and select the 
 
 <img src='https://cms.pdfrest.com/content/images/2023/08/2ceab802-4070-45b7-a3ca-ff5d701e764c.png' alt='Select HTTP action'>
 
-Now you're ready to send your first call to pdfRest, which will use the [Upload Files](https://pdfrest.com/apitools/upload-files/) tool to prepare files for subsequent processing steps.
+Now you're ready to send your first call to pdfRest, which will use the [Upload Files](https://pdfrest.com/apitools/upload-files/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) tool to prepare files for subsequent processing steps.
 
 - For `Method`, select `POST`
 - For `URI`, enter the endpoint `https://api.pdfrest.com/upload`
@@ -75,7 +75,7 @@ If everything is successful, your `Parse JSON` step will look something like thi
 
 <img src='https://cms.pdfrest.com/content/images/2023/08/9c6675aa-2768-42f4-a6fe-aa6f1885fa64.png' alt='Parse JSON Schema'>
 
-Next, you will create another `HTTP` step, just the same as you did before, with the only differences being the `URI` (this will be the endpoint of the API Tool you select for processing - https://api.pdfrest.com/pdf for this example), and the `Body`, which will be JSON containing the ID from the previous step and any other required or optional parameters for the selected endpoint. Please consult the [API Reference Guide](https://pdfrest.com/documentation.html) for complete documentation details.
+Next, you will create another `HTTP` step, just the same as you did before, with the only differences being the `URI` (this will be the endpoint of the API Tool you select for processing - https://api.pdfrest.com/pdf for this example), and the `Body`, which will be JSON containing the ID from the previous step and any other required or optional parameters for the selected endpoint. Please consult the [API Reference Guide](https://docs.pdfrest.com/pdfrest-api-toolkit-cloud/api-reference-guide/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) for complete documentation details.
 
 For this example, you will be sending a call to the `/pdf` endpoint with only the `id` that you parsed out of the Upload step:
 
@@ -109,4 +109,4 @@ Of course, you can customize the end step to pass pdfRest output files anywhere 
 
 
 ## Support
-If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/) how we can help!
+If you have any trouble getting this set up or would like more information about how pdfRest can solve your PDF processing challenges, please [let us know](https://pdfrest.com/support/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) how we can help!

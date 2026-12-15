@@ -7,7 +7,7 @@
 
 Along with most developers and technology enthusiasts, we've tracked the progress of AI as it has taken leaps forward over the last few years. The technology has reached an exciting and critical point where it can now provide significant functional value to organizations. While services like OpenAI's [ChatGPT](https://platform.openai.com/overview) are now available to solve complex problems using the power of Large Language Models (LLMs), this only covers one side of any major problem-solving equation, as these services require input to be provided in the form of text prompts. This leads to a fundamental question, "Where does the input text come from?"
 
-At pdfRest, we're excited to dive into this question and share some creative ideas for pairing a document processing toolkit, like pdfRest, with an LLM AI service, like ChatGPT, to unlock data from digital documents and create powerful synergy between these services. Join us on an inspirational journey below as we take you step-by-step through a functional solution to integrate the pdfRest [Query PDF](https://pdfrest.com/apitools/query-pdf/) API Tool with OpenAI's ChatGPT API to generate simple, human-readable summaries of complex PDF document metadata and conditional information!
+At pdfRest, we're excited to dive into this question and share some creative ideas for pairing a document processing toolkit, like pdfRest, with an LLM AI service, like ChatGPT, to unlock data from digital documents and create powerful synergy between these services. Join us on an inspirational journey below as we take you step-by-step through a functional solution to integrate the pdfRest [Query PDF](https://pdfrest.com/apitools/query-pdf/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) API Tool with OpenAI's ChatGPT API to generate simple, human-readable summaries of complex PDF document metadata and conditional information!
 <br/><br/>
 
 ## Testing ChatGPT
@@ -61,10 +61,10 @@ ChatGPT has been trained on so much information that it can recognize structure 
 <br/><br/>
 
 ## Proof of Concept
-With promising results from our manual testing, we moved on to develop a programmatic proof of concept using both the pdfRest [Cloud API](https://pdfrest.com/products/cloud-api/) and the OpenAI API. pdfRest is compatible with all major programming languages, and [OpenAI's documentation](https://platform.openai.com/docs/libraries/python-library) provides packages for both Python and JavaScript, so for this example we decided to work with Python.
+With promising results from our manual testing, we moved on to develop a programmatic proof of concept using both the pdfRest [Cloud API](https://pdfrest.com/products/pdfrest-api-toolkit-cloud/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) and the OpenAI API. pdfRest is compatible with all major programming languages, and [OpenAI's documentation](https://platform.openai.com/docs/libraries/python-library) provides packages for both Python and JavaScript, so for this example we decided to work with Python.
 
 To get started, we signed up for an API Key with each service:
-- [pdfRest Get Started](https://pdfrest.com/getstarted/)
+- [pdfRest Get Started](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples)
 - [OpenAI Sign Up](https://platform.openai.com/signup?launch)
   
 Then we installed the ChatGPT Python package, ensuring it worked as expected. Next, we found pdfRest code samples for the `/pdf-info` endpoint from the official [pdfRest API Samples GitHub Repository](https://github.com/datalogics/pdf-rest-api-samples). With very little modification, we ended up with the following code:
@@ -182,4 +182,4 @@ ChatGPT has plenty of tricks up its sleeve, and we are not limited to generating
 
 pdfRest is also working to support more advanced AI-based digital document workflows - check back soon for announcements about new text extraction solutions that will support extracting PDF text content to send straight to ChatGPT or other AI services for summarization, interpretation, and analysis.
 
-Do you have other ideas or requirements for integrating digitial document workflows with AI technologies? [Let us know](https://pdfrest.com/support/), and we'll be happy to help you on your journey!
+Do you have other ideas or requirements for integrating digitial document workflows with AI technologies? [Let us know](https://pdfrest.com/support/?utm_source=github&utm_medium=referral&utm_campaign=api_samples), and we'll be happy to help you on your journey!

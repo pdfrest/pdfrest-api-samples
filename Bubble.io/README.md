@@ -1,1 +1,1 @@
-This directory contains examples and instructions for integrating [pdfRest](https://pdfrest.com) with the low-code platform [Bubble.io](https://bubble.io) to support PDF processing workflows within Bubble applications.
+This directory contains examples and instructions for integrating [pdfRest](https://pdfrest.com/?utm_source=github&utm_medium=referral&utm_campaign=api_samples) with the low-code platform [Bubble.io](https://bubble.io) to support PDF processing workflows within Bubble applications.

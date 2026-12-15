@@ -5,7 +5,7 @@ These C++ examples mirror the DotNET samples: JSON Payload (upload → JSON call
 ## Prerequisites
 - CMake 3.16+ and a C++20 compiler (Clang/GCC/MSVC)
 - vcpkg (package manager): https://vcpkg.io/en/getting-started
-- pdfRest API key: https://pdfrest.com/getstarted/
+- [Get a free pdfRest API key](https://pdfrest.com/apitools/?signup=true&utm_source=github&utm_medium=referral&utm_campaign=api_samples)
 
 ## Install Dependencies (vcpkg)
 - Install required libraries:
@@ -25,7 +25,7 @@ These C++ examples mirror the DotNET samples: JSON Payload (upload → JSON call
 ## Environment
 - Copy `.env.example` to `.env` and set:
   - `PDFREST_API_KEY=your_api_key_here`
-  - Optional: `PDFREST_URL=https://eu-api.pdfrest.com` (EU/GDPR region). More info: https://pdfrest.com/pricing#how-do-eu-gdpr-api-calls-work
+  - Optional: `PDFREST_URL=https://eu-api.pdfrest.com` (EU/GDPR region). More info: [EU GDPR API calls](https://pdfrest.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=api_samples#how-do-eu-gdpr-api-calls-work)
 
 ## Run Samples
 - JSON two‑step (upload → JSON):
