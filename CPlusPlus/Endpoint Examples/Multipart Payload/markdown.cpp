@@ -16,6 +16,8 @@
  * - Prints the JSON response to stdout; non-2xx exits with concise error.
  */
 
+#include "../../cloud_api.h"
+
 #include <cpr/cpr.h>
 #include <filesystem>
 #include <iostream>
@@ -23,11 +25,6 @@
 #include <cstdlib>
 
 namespace fs = std::filesystem;
-
-static std::string rtrim_slashes(std::string s) {
-    while (!s.empty() && (s.back() == '/' || s.back() == '\\')) s.pop_back();
-    return s;
-}
 
 static void load_dotenv_if_present(const fs::path &path) {
     std::ifstream f(path);
@@ -80,8 +77,10 @@ int main(int argc, char **argv) {
         std::cerr << "Missing PDFREST_API_KEY\n";
         return 1;
     }
-    std::string base = getenv("PDFREST_URL") ? getenv("PDFREST_URL") : "https://api.pdfrest.com";
-    base = rtrim_slashes(base);
+    const auto base = pdfrest::cloud_api_origin();
+    if (!base) {
+        return 1;
+    }
 
     // Do not set Content-Type explicitly for multipart; cpr will set it with a boundary
     cpr::Header hdr{{"Api-Key", key}, {"Accept", "application/json"}};
@@ -89,7 +88,7 @@ int main(int argc, char **argv) {
         {"file", cpr::File{input.string()}},
         {"page_break_comments", "on"}
     };
-    auto res = cpr::Post(cpr::Url{base + "/markdown"}, hdr, mp);
+    auto res = cpr::Post(cpr::Url{*base + "/markdown"}, hdr, mp, cpr::Redirect{0L, false});
     if (res.error || res.status_code < 200 || res.status_code >= 300) {
         std::cerr << "Request failed (" << res.status_code << ")\n"
                   << res.error.message << "\n" << res.text << "\n";

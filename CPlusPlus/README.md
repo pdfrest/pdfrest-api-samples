@@ -27,6 +27,11 @@ These C++ examples mirror the DotNET samples: JSON Payload (upload → JSON call
   - `PDFREST_API_KEY=your_api_key_here`
   - Optional: `PDFREST_URL=https://eu-api.pdfrest.com` (EU/GDPR region). More info: [EU GDPR API calls](https://pdfrest.com/pricing/?utm_source=github&utm_medium=referral&utm_campaign=api_samples#how-do-eu-gdpr-api-calls-work)
 
+The merge, JSON summarize, and multipart Markdown samples accept the US
+(`https://api.pdfrest.com`) and EU (`https://eu-api.pdfrest.com`) Cloud API
+origins. Leaving `PDFREST_URL` unset or empty selects the US origin. These
+samples stop on HTTP redirects.
+
 ## Run Samples
 - JSON two‑step (upload → JSON):
   - `./build/markdown_json /path/to/input.pdf`
