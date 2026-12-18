@@ -12,6 +12,7 @@ static void PrintUsage()
     Console.Error.WriteLine("JSON Payload (upload + JSON):");
     Console.Error.WriteLine("  Conversions:");
     Console.Error.WriteLine("    markdown-json <pdf>                 Convert PDF to Markdown");
+    Console.Error.WriteLine("    dvs-html-json <id> [pages] [output]      Convert an uploaded PDF or image to HTML");
     Console.Error.WriteLine("    rasterized-pdf <pdf>               Rasterize PDF pages");
     Console.Error.WriteLine("    pdf <file>                         Convert file to PDF");
     Console.Error.WriteLine("    pdf-from-email <file>              Convert Email (.eml) to PDF");
@@ -75,6 +76,7 @@ static void PrintUsage()
     Console.Error.WriteLine("    pdf-from-email-multipart <file>    Convert Email (.eml) to PDF");
     Console.Error.WriteLine("    pdf-from-postscript-multipart <ps> <jobOptions>  Convert PostScript to PDF");
     Console.Error.WriteLine("    postscript-multipart <pdf>         Convert PDF to PostScript");
+    Console.Error.WriteLine("    dvs-html-multipart <file> [pages] [output]  Convert PDF or image to HTML");
     Console.Error.WriteLine("    pdf-from-markdown|csv|json|xml|text-multipart <file>  Structured input to PDF");
     Console.Error.WriteLine("    markdown-multipart <file>          Convert to Markdown");
     Console.Error.WriteLine("    rasterized-pdf-multipart <pdf>     Rasterize PDF");
@@ -247,6 +249,9 @@ switch (cmd)
     case "translated-pdf-text":
         await Samples.EndpointExamples.JsonPayload.TranslatedPdfText.Execute(rest);
         break;
+    case "dvs-html-json":
+        await Samples.EndpointExamples.JsonPayload.DvsHtml.Execute(rest);
+        break;
     case "markdown-json":
         await Samples.EndpointExamples.JsonPayload.Markdown.Execute(rest);
         break;
@@ -294,6 +299,9 @@ switch (cmd)
         break;
     case "pdf-from-postscript-multipart":
         await Samples.EndpointExamples.MultipartPayload.PdfFromPostscript.Execute(rest);
+        break;
+    case "dvs-html-multipart":
+        await Samples.EndpointExamples.MultipartPayload.DvsHtml.Execute(rest);
         break;
     case "postscript-multipart":
         await Samples.EndpointExamples.MultipartPayload.Postscript.Execute(rest);
